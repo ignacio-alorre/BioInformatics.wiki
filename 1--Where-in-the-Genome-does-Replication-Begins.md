@@ -1,4 +1,4 @@
-##<u>Why is it important to find the origin of replication?</u>
+## <u>Why is it important to find the origin of replication?</u>
 
 One of our first students on Coursera was Dr. Mate Ravasz, a biologist who was working on replication. The following answer is inspired by his response on the class discussion forum.
 
@@ -9,14 +9,14 @@ An error during replication can lead to various diseases, including cancer. **To
 As mentioned in the main text, biologists often design **self-replicating DNA segments**, called **plasmids**, by inserting an origin of replication into them. This is a crucial capability for many genetic engineering experiments, since **placing a plasmid into a cell will allow it to replicate**. When a **cell replicates**, its **plasmids are distributed to sister cells**. Therefore, if we know more about replication origins, we can introduce foreign DNA into an organism and have it stably maintained.
 
 
-##<u>How does DnaA know which DnaA box to bind to?</u>
+## <u>How does DnaA know which DnaA box to bind to?</u>
 
 DnaA does not necessarily bind to just one DnaA box. In fact, it may bind to all of them.
 
-##<u>How would we select the parameter k (the length of the DnaA box) if we did not know that DnaA boxes typically have length 9?</u>
+## <u>How would we select the parameter k (the length of the DnaA box) if we did not know that DnaA boxes typically have length 9?</u>
 
 
-##<u>Why do we count the number of overlapping rather than the number of non-overlapping occurrences of k-mers when we search for DnaA boxes?</u>
+## <u>Why do we count the number of overlapping rather than the number of non-overlapping occurrences of k-mers when we search for DnaA boxes?</u>
 
 Depending on the application, biologists may choose to analyze overlapping or non-overlapping k-mers. In the case when we search for DnaA boxes, this distinction is not very important
 
