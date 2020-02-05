@@ -1,3 +1,7 @@
+
+
+# FAQ
+
 ## <u>Why is it important to find the origin of replication?</u>
 
 One of our first students on Coursera was Dr. Mate Ravasz, a biologist who was working on replication. The following answer is inspired by his response on the class discussion forum.
