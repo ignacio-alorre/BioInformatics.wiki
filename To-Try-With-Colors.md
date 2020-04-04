@@ -4,4 +4,4 @@
   .text-blue on white
 </div>
 
-`#hexhex`
+`#FF0000`
