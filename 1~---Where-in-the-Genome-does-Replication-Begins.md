@@ -45,4 +45,9 @@ COUNT(ACAACTATGCATACTATCGGGAACTATCCT, ACTAT) = 3.
 We say the *Pattern* is a **most frequent k-mer** in Text it it maximizes *COUNT(text,pattern)* among all *k-mers*. For example "**ACTAT**" is a most frequent 5-mer in "ACA**ACTAT**GCAT**ACTAT**CGGGA**ACTAT**CCT"
 
 
+code
+
+Now we can calculate how frequent is a k-mer inside a text, we are going to analyse again the *oriC* region of *Vibrio cholerae*. Experiments have revealed that bacterial *DnaA boxes* are usually 9 nucleotides long. The probability that a 9-mer appearing 3 or more times in a random DNA string of length 500 is approximately 1/1300.
+
+**Probabilities of patterns in a string**
 
